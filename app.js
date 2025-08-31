@@ -1,0 +1,1 @@
+console.log("I have ate ur dad's hair")
